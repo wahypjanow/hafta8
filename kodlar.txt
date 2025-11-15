@@ -1,0 +1,15 @@
+select * from urunler
+inner join kategoriler
+on kategorile.category_id.urunler.category_id
+where list_price>(select avg(list_price)
+fromurunler)
+order by list_price
+
+
+
+
+
+
+SELECT        COUNT(*) AS Expr1
+FROM            musteriler
+WHERE        (first_name LIKE 'a___%')
